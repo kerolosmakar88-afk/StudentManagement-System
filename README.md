@@ -23,4 +23,4 @@ python3 -m pytest -v
 ```
 
 The project stores records in memory while the program is running. Persistence can be added later as a maintenance/evolution task.
-Version 1.1
+Version 2.0 from feature branch
