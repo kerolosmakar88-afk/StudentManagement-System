@@ -52,3 +52,8 @@ def test_reject_empty_name():
 def test_reject_duplicate_id(students):
     with pytest.raises(ValueError):
         add_student(students, "1001", "Ali", 21, "IT")
+
+
+def test_reject_whitespace_only_name():
+    with pytest.raises(ValueError):
+        add_student({}, "1003", "   ", 20, "IT")
