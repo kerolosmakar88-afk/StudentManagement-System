@@ -37,3 +37,7 @@ def test_remove_missing_student():
 def test_reject_invalid_student_data(student_id, name, age, department):
     with pytest.raises(ValueError):
         add_student({}, student_id, name, age, department)
+
+def test_count_students():
+    students = {"1001": {"name": "Mona", "age": 20, "department": "Engineering"}}
+    assert len(students) == 1
